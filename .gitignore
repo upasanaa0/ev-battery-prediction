@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+data/ev_dataset.csv
+models/*.pkl
+outputs/
+.DS_Store
